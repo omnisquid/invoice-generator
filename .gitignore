@@ -1,0 +1,10 @@
+my_details.py
+invoice_data.xlsx
+*.pdf
+__pycache__/
+venv/
+# Not part of this project
+omnisquid*
+Reportlab Table Formatting.txt
+test_samples/
+tests_and_sample_code/
